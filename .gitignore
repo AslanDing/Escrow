@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+
+# run outputs (scripts/run_demo.sh), the plugin entry-point stub (scripts/common.sh),
+# and local tools such as tla2tools.jar
+results/
+.entry_points/
+tools/
