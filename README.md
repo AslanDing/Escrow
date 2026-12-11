@@ -1,11 +1,13 @@
 # Escrow
 
+[![arXiv](https://img.shields.io/badge/arXiv-2612.15274-b31b1b.svg)](https://arxiv.org/abs/2612.15274)
+
 Escrow keeps prompt injections from turning into an LLM agent's tool calls. Before a risky call
 runs, it asks the same model, from the clean state it was in before it read any untrusted data,
 whether the user's request calls for it.
 
-This is the code of the paper **Authorizing Agent Tool Calls on Clean Model State** (arXiv link
-to be added).
+This is the code of the paper **Authorizing Agent Tool Calls on Clean Model State**
+([arXiv:2612.15274](https://arxiv.org/abs/2612.15274)).
 
 ## What the paper does
 
@@ -200,10 +202,15 @@ docs/figures/      the figures above, from the paper
 ## Citation
 
 ```bibtex
-@misc{escrow2026,
-  title  = {Authorizing Agent Tool Calls on Clean Model State},
-  year   = {2026},
-  note   = {arXiv preprint, to appear}
+@misc{zheng2026authorizing,
+  title         = {Authorizing Agent Tool Calls on Clean Model State},
+  author        = {Xu Zheng and Shouwei Gao and Chao Shi and Zhuomin Chen and Weidong Zhu
+                   and Wenqian Dong and Mo Sha and Wei Cheng and Dongsheng Luo},
+  year          = {2026},
+  eprint        = {2612.15274},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CR},
+  url           = {https://arxiv.org/abs/2612.15274}
 }
 ```
 

@@ -10,6 +10,10 @@ dependencies = [
     "transformers>=5.0",
 ]
 
+[project.urls]
+Paper = "https://arxiv.org/abs/2612.15274"
+Repository = "https://github.com/AslanDing/Escrow"
+
 [project.optional-dependencies]
 hf = ["torch>=2.6"]
 mcp = ["mcp>=2.0"]
